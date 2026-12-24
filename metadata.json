@@ -1,0 +1,8 @@
+{
+  "name": "Calcsmart",
+  "description": "Precision mortgage, loan, and scientific calculators with amortization schedules, dark mode, calculation history, and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
